@@ -1,0 +1,4 @@
+# Simple exponential smoothing (smoothing.py), the range from its own past misses over the last
+# 52 weeks. Alpha is picked on the 13 validation weeks before the cutoff.
+name: smoothing
+method: smoothing

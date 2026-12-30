@@ -1,0 +1,18 @@
+# The shipped recipe: four quantile boosters (50 / 75 / 90 / 95 %), one model for every modelled
+# product and every week before the cutoff, targets divided by the product's 8-week mean. Depth,
+# rate and the number of rounds come from the 13 weeks before the cutoff (early stopping on the
+# median's pinball loss), which also calibrate the upper quantiles; the final models are refit
+# on every week before the cutoff. The backtest never touches any of this.
+name: xgb
+cutoff: 2011-06-06
+validation_weeks: 13
+search: true
+calibrate: true
+n_estimators: 2000
+early_stopping_rounds: 50
+grid_depths: [2, 3, 4]
+grid_rates: [0.03, 0.1]
+subsample: 0.8
+colsample_bytree: 0.8
+min_child_weight: 20
+seed: 42

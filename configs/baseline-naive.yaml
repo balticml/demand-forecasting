@@ -1,0 +1,4 @@
+# Same as last week; the range from the product's own week-to-week changes over the last 52
+# weeks. What a shop does without a forecast: the bar every method must clear.
+name: naive
+method: naive

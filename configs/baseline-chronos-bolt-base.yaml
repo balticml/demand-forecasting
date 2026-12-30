@@ -1,0 +1,6 @@
+# The same foundation model at base size: does a bigger model help?
+name: chronos-bolt-base
+method: chronos
+model: amazon/chronos-bolt-base
+context_weeks: 104
+batch_size: 64

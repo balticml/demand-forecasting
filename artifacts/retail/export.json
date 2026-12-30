@@ -1,0 +1,18 @@
+{
+  "run": "20261107-234205-xgb",
+  "version": "3.0.0",
+  "trees": {
+    "0.5": 854,
+    "0.75": 854,
+    "0.9": 854,
+    "0.95": 854
+  },
+  "parity_max_abs_diff": 1.0918854300712155e-05,
+  "size_kb": {
+    "model.json": 1707.3,
+    "showcase.json": 4.8
+  },
+  "size_gzip_kb": {
+    "model.json": 392.3
+  }
+}

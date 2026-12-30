@@ -1,0 +1,588 @@
+{
+  "run": "20261107-234232-chronos-bolt-base",
+  "name": "chronos-bolt-base",
+  "model": "amazon/chronos-bolt-base",
+  "kind": "baseline",
+  "seconds": 7.0,
+  "params": 205292928,
+  "seed": null,
+  "weeks": [
+    "2011-06-06",
+    "2011-11-28"
+  ],
+  "products": 400,
+  "n": 10400,
+  "units": 914475.0,
+  "wape": 56.27,
+  "wape_last_week": 74.3,
+  "coverage": {
+    "q50": 52.6,
+    "q75": 77.6,
+    "q90": 90.2,
+    "q95": 90.2
+  },
+  "pinball": {
+    "q50": 0.5627,
+    "q75": 0.5863,
+    "q90": 0.4404,
+    "q95": 0.3455
+  },
+  "orders": {
+    "levels": {
+      "2": {
+        "weeks": 10400,
+        "stockout_weeks": 4728,
+        "leftover": 157631.0
+      },
+      "4": {
+        "weeks": 10400,
+        "stockout_weeks": 2232,
+        "leftover": 461689.0
+      },
+      "10": {
+        "weeks": 10400,
+        "stockout_weeks": 990,
+        "leftover": 986524.0
+      },
+      "20": {
+        "weeks": 10400,
+        "stockout_weeks": 990,
+        "leftover": 986524.0
+      }
+    },
+    "last_week": {
+      "weeks": 10400,
+      "stockout_weeks": 4905,
+      "leftover": 330259.0
+    }
+  },
+  "showcase": {
+    "n": 260,
+    "units": 178076.0,
+    "wape": 47.62,
+    "wape_last_week": 60.48,
+    "coverage": {
+      "q50": 46.9,
+      "q75": 76.2,
+      "q90": 88.1,
+      "q95": 88.1
+    },
+    "pinball": {
+      "q50": 0.4762,
+      "q75": 0.4986,
+      "q90": 0.3796,
+      "q95": 0.3043
+    },
+    "orders": {
+      "levels": {
+        "2": {
+          "weeks": 260,
+          "stockout_weeks": 138,
+          "leftover": 21795.0
+        },
+        "4": {
+          "weeks": 260,
+          "stockout_weeks": 62,
+          "leftover": 71985.0
+        },
+        "10": {
+          "weeks": 260,
+          "stockout_weeks": 31,
+          "leftover": 154568.0
+        },
+        "20": {
+          "weeks": 260,
+          "stockout_weeks": 31,
+          "leftover": 154568.0
+        }
+      },
+      "last_week": {
+        "weeks": 260,
+        "stockout_weeks": 139,
+        "leftover": 51978.0
+      }
+    }
+  },
+  "by_product": {
+    "85123A": {
+      "name": "White Hanging Heart T-Light Holder",
+      "n": 26,
+      "units": 15653.0,
+      "wape": 50.08,
+      "wape_last_week": 57.68,
+      "coverage": {
+        "q50": 53.8,
+        "q75": 80.8,
+        "q90": 88.5,
+        "q95": 88.5
+      },
+      "pinball": {
+        "q50": 0.5008,
+        "q75": 0.5198,
+        "q90": 0.3375,
+        "q95": 0.2275
+      },
+      "orders": {
+        "levels": {
+          "2": {
+            "weeks": 26,
+            "stockout_weeks": 12,
+            "leftover": 3406.0
+          },
+          "4": {
+            "weeks": 26,
+            "stockout_weeks": 5,
+            "leftover": 9407.0
+          },
+          "10": {
+            "weeks": 26,
+            "stockout_weeks": 3,
+            "leftover": 18152.0
+          },
+          "20": {
+            "weeks": 26,
+            "stockout_weeks": 3,
+            "leftover": 18152.0
+          }
+        },
+        "last_week": {
+          "weeks": 26,
+          "stockout_weeks": 14,
+          "leftover": 4463.0
+        }
+      }
+    },
+    "85099B": {
+      "name": "Jumbo Bag Red Retrospot",
+      "n": 26,
+      "units": 28444.0,
+      "wape": 35.96,
+      "wape_last_week": 49.43,
+      "coverage": {
+        "q50": 42.3,
+        "q75": 73.1,
+        "q90": 88.5,
+        "q95": 88.5
+      },
+      "pinball": {
+        "q50": 0.3596,
+        "q75": 0.3331,
+        "q90": 0.2276,
+        "q95": 0.18
+      },
+      "orders": {
+        "levels": {
+          "2": {
+            "weeks": 26,
+            "stockout_weeks": 15,
+            "leftover": 3078.0
+          },
+          "4": {
+            "weeks": 26,
+            "stockout_weeks": 7,
+            "leftover": 8196.0
+          },
+          "10": {
+            "weeks": 26,
+            "stockout_weeks": 3,
+            "leftover": 15418.0
+          },
+          "20": {
+            "weeks": 26,
+            "stockout_weeks": 3,
+            "leftover": 15418.0
+          }
+        },
+        "last_week": {
+          "weeks": 26,
+          "stockout_weeks": 14,
+          "leftover": 6641.0
+        }
+      }
+    },
+    "20725": {
+      "name": "Lunch Bag Red Retrospot",
+      "n": 26,
+      "units": 10684.0,
+      "wape": 30.36,
+      "wape_last_week": 42.56,
+      "coverage": {
+        "q50": 57.7,
+        "q75": 73.1,
+        "q90": 92.3,
+        "q95": 92.3
+      },
+      "pinball": {
+        "q50": 0.3036,
+        "q75": 0.2592,
+        "q90": 0.1301,
+        "q95": 0.0714
+      },
+      "orders": {
+        "levels": {
+          "2": {
+            "weeks": 26,
+            "stockout_weeks": 11,
+            "leftover": 1361.0
+          },
+          "4": {
+            "weeks": 26,
+            "stockout_weeks": 7,
+            "leftover": 3518.0
+          },
+          "10": {
+            "weeks": 26,
+            "stockout_weeks": 2,
+            "leftover": 6351.0
+          },
+          "20": {
+            "weeks": 26,
+            "stockout_weeks": 2,
+            "leftover": 6351.0
+          }
+        },
+        "last_week": {
+          "weeks": 26,
+          "stockout_weeks": 15,
+          "leftover": 2200.0
+        }
+      }
+    },
+    "21212": {
+      "name": "Pack Of 72 Retrospot Cake Cases",
+      "n": 26,
+      "units": 15899.0,
+      "wape": 48.7,
+      "wape_last_week": 66.5,
+      "coverage": {
+        "q50": 69.2,
+        "q75": 84.6,
+        "q90": 92.3,
+        "q95": 92.3
+      },
+      "pinball": {
+        "q50": 0.487,
+        "q75": 0.4677,
+        "q90": 0.284,
+        "q95": 0.1697
+      },
+      "orders": {
+        "levels": {
+          "2": {
+            "weeks": 26,
+            "stockout_weeks": 8,
+            "leftover": 4552.0
+          },
+          "4": {
+            "weeks": 26,
+            "stockout_weeks": 4,
+            "leftover": 10803.0
+          },
+          "10": {
+            "weeks": 26,
+            "stockout_weeks": 2,
+            "leftover": 18619.0
+          },
+          "20": {
+            "weeks": 26,
+            "stockout_weeks": 2,
+            "leftover": 18619.0
+          }
+        },
+        "last_week": {
+          "weeks": 26,
+          "stockout_weeks": 16,
+          "leftover": 5128.0
+        }
+      }
+    },
+    "84077": {
+      "name": "World War 2 Gliders Asstd Designs",
+      "n": 26,
+      "units": 24448.0,
+      "wape": 51.13,
+      "wape_last_week": 76.38,
+      "coverage": {
+        "q50": 42.3,
+        "q75": 88.5,
+        "q90": 96.2,
+        "q95": 96.2
+      },
+      "pinball": {
+        "q50": 0.5113,
+        "q75": 0.5592,
+        "q90": 0.5328,
+        "q95": 0.4134
+      },
+      "orders": {
+        "levels": {
+          "2": {
+            "weeks": 26,
+            "stockout_weeks": 15,
+            "leftover": 3141.0
+          },
+          "4": {
+            "weeks": 26,
+            "stockout_weeks": 3,
+            "leftover": 14202.0
+          },
+          "10": {
+            "weeks": 26,
+            "stockout_weeks": 1,
+            "leftover": 32797.0
+          },
+          "20": {
+            "weeks": 26,
+            "stockout_weeks": 1,
+            "leftover": 32797.0
+          }
+        },
+        "last_week": {
+          "weeks": 26,
+          "stockout_weeks": 12,
+          "leftover": 9715.0
+        }
+      }
+    },
+    "84879": {
+      "name": "Assorted Colour Bird Ornament",
+      "n": 26,
+      "units": 21418.0,
+      "wape": 41.21,
+      "wape_last_week": 55.95,
+      "coverage": {
+        "q50": 42.3,
+        "q75": 84.6,
+        "q90": 92.3,
+        "q95": 92.3
+      },
+      "pinball": {
+        "q50": 0.4121,
+        "q75": 0.4658,
+        "q90": 0.4279,
+        "q95": 0.3614
+      },
+      "orders": {
+        "levels": {
+          "2": {
+            "weeks": 26,
+            "stockout_weeks": 15,
+            "leftover": 2355.0
+          },
+          "4": {
+            "weeks": 26,
+            "stockout_weeks": 4,
+            "leftover": 7867.0
+          },
+          "10": {
+            "weeks": 26,
+            "stockout_weeks": 2,
+            "leftover": 17411.0
+          },
+          "20": {
+            "weeks": 26,
+            "stockout_weeks": 2,
+            "leftover": 17411.0
+          }
+        },
+        "last_week": {
+          "weeks": 26,
+          "stockout_weeks": 12,
+          "leftover": 5707.0
+        }
+      }
+    },
+    "22197": {
+      "name": "Small Popcorn Holder",
+      "n": 26,
+      "units": 33217.0,
+      "wape": 47.58,
+      "wape_last_week": 46.69,
+      "coverage": {
+        "q50": 30.8,
+        "q75": 65.4,
+        "q90": 80.8,
+        "q95": 80.8
+      },
+      "pinball": {
+        "q50": 0.4758,
+        "q75": 0.4934,
+        "q90": 0.3597,
+        "q95": 0.321
+      },
+      "orders": {
+        "levels": {
+          "2": {
+            "weeks": 26,
+            "stockout_weeks": 18,
+            "leftover": 1258.0
+          },
+          "4": {
+            "weeks": 26,
+            "stockout_weeks": 9,
+            "leftover": 6229.0
+          },
+          "10": {
+            "weeks": 26,
+            "stockout_weeks": 5,
+            "leftover": 17559.0
+          },
+          "20": {
+            "weeks": 26,
+            "stockout_weeks": 5,
+            "leftover": 17559.0
+          }
+        },
+        "last_week": {
+          "weeks": 26,
+          "stockout_weeks": 15,
+          "leftover": 6383.0
+        }
+      }
+    },
+    "20971": {
+      "name": "Pink Blue Felt Craft Trinket Box",
+      "n": 26,
+      "units": 8627.0,
+      "wape": 78.12,
+      "wape_last_week": 100.6,
+      "coverage": {
+        "q50": 46.2,
+        "q75": 61.5,
+        "q90": 76.9,
+        "q95": 76.9
+      },
+      "pinball": {
+        "q50": 0.7812,
+        "q75": 0.9609,
+        "q90": 0.7746,
+        "q95": 0.7512
+      },
+      "orders": {
+        "levels": {
+          "2": {
+            "weeks": 26,
+            "stockout_weeks": 14,
+            "leftover": 572.0
+          },
+          "4": {
+            "weeks": 26,
+            "stockout_weeks": 10,
+            "leftover": 2051.0
+          },
+          "10": {
+            "weeks": 26,
+            "stockout_weeks": 6,
+            "leftover": 5169.0
+          },
+          "20": {
+            "weeks": 26,
+            "stockout_weeks": 6,
+            "leftover": 5169.0
+          }
+        },
+        "last_week": {
+          "weeks": 26,
+          "stockout_weeks": 16,
+          "leftover": 4224.0
+        }
+      }
+    },
+    "15036": {
+      "name": "Assorted Colours Silk Fan",
+      "n": 26,
+      "units": 10497.0,
+      "wape": 72.78,
+      "wape_last_week": 92.14,
+      "coverage": {
+        "q50": 42.3,
+        "q75": 76.9,
+        "q90": 88.5,
+        "q95": 88.5
+      },
+      "pinball": {
+        "q50": 0.7278,
+        "q75": 0.8035,
+        "q90": 0.5654,
+        "q95": 0.4227
+      },
+      "orders": {
+        "levels": {
+          "2": {
+            "weeks": 26,
+            "stockout_weeks": 15,
+            "leftover": 1021.0
+          },
+          "4": {
+            "weeks": 26,
+            "stockout_weeks": 6,
+            "leftover": 6580.0
+          },
+          "10": {
+            "weeks": 26,
+            "stockout_weeks": 3,
+            "leftover": 16467.0
+          },
+          "20": {
+            "weeks": 26,
+            "stockout_weeks": 3,
+            "leftover": 16467.0
+          }
+        },
+        "last_week": {
+          "weeks": 26,
+          "stockout_weeks": 11,
+          "leftover": 4861.0
+        }
+      }
+    },
+    "47566": {
+      "name": "Party Bunting",
+      "n": 26,
+      "units": 9189.0,
+      "wape": 46.06,
+      "wape_last_week": 54.23,
+      "coverage": {
+        "q50": 42.3,
+        "q75": 73.1,
+        "q90": 84.6,
+        "q95": 84.6
+      },
+      "pinball": {
+        "q50": 0.4606,
+        "q75": 0.4579,
+        "q90": 0.346,
+        "q95": 0.2853
+      },
+      "orders": {
+        "levels": {
+          "2": {
+            "weeks": 26,
+            "stockout_weeks": 15,
+            "leftover": 1051.0
+          },
+          "4": {
+            "weeks": 26,
+            "stockout_weeks": 7,
+            "leftover": 3132.0
+          },
+          "10": {
+            "weeks": 26,
+            "stockout_weeks": 4,
+            "leftover": 6625.0
+          },
+          "20": {
+            "weeks": 26,
+            "stockout_weeks": 4,
+            "leftover": 6625.0
+          }
+        },
+        "last_week": {
+          "weeks": 26,
+          "stockout_weeks": 14,
+          "leftover": 2656.0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+/* Styles of everything forecast-widget.js creates. They use the page's tokens (--ink, --paper,
+   --sea, --mist, --sans, --mono, ...; web/index.html has the list) and the page's .panel. */
+.fc-step-label,.fc-eyebrow,.fc-tick,.fc-back,.fc-tally,.fc-legend,.fc-caption,.fc-notice,.fc-own{font-family:var(--mono)}
+.fc-step{display:flex;flex-direction:column;gap:12px;border-top:2px solid var(--ink);padding-top:12px}
+.fc-step-label,.fc-eyebrow{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.fc-eyebrow{display:block;margin:0}
+.fc-step-row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.fc-products{display:flex;flex-wrap:wrap;gap:8px}
+.fc-product,.fc-choice{font:14px/1.3 var(--sans);padding:8px 12px;border:2px solid var(--mist);background:var(--white);color:var(--ink);cursor:pointer}
+.fc-product:hover,.fc-choice:hover{border-color:var(--ink)}
+.fc-product[aria-pressed="true"],.fc-choice[aria-pressed="true"]{border-color:var(--sea);background:var(--sea);color:var(--white)}
+.fc-order-step{flex-direction:row;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 32px;padding-top:16px}
+.fc-answer{display:flex;flex-direction:column;gap:8px;flex:1 1 320px;min-width:0}
+.fc-headline{margin:0;font:500 clamp(40px,6vw,60px)/1 var(--display)}
+.fc-sub{margin:0;font-size:15px;max-width:46ch}
+.fc-stock{display:flex;flex-direction:column;gap:8px}
+.fc-choices{display:flex}
+.fc-choice{position:relative}
+.fc-choice+.fc-choice{margin-left:-2px}
+.fc-choice:hover,.fc-choice[aria-pressed="true"]{z-index:1}
+.fc-chartwrap{min-width:0}
+.fc-chart{display:block;width:100%;height:auto}
+.fc-grid{stroke:var(--mist);stroke-width:1}
+.fc-axis{stroke:var(--ink);stroke-width:1}
+.fc-tick{font-size:11px;fill:var(--muted)}
+.fc-next-label{fill:var(--ink);paint-order:stroke;stroke:var(--white);stroke-width:4px;stroke-linejoin:round}
+.fc-bar{fill:var(--haze)}
+.fc-over{fill:var(--ink)}
+.fc-order{fill:none;stroke:var(--sea);stroke-width:2}
+.fc-next{fill:var(--sea)}
+.fc-drawline{fill:none;stroke:var(--ink);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.fc-hit{fill:transparent}
+.fc-legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:12px;color:var(--muted);margin-top:-4px}
+.fc-legend-item{display:inline-flex;gap:6px;align-items:center}
+.fc-go{font:500 14px var(--sans);padding:10px 16px;border:2px solid var(--ink);background:var(--ink);color:var(--white);cursor:pointer}
+.fc-go:hover{background:var(--sea);border-color:var(--sea)}
+.fc-back{font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:8px 12px;border:2px solid var(--ink);background:var(--white);color:var(--ink);cursor:pointer}
+.fc-back:hover{background:var(--ink);color:var(--white)}
+.fc-tally{border-collapse:collapse;font-size:13px;width:100%;max-width:600px;font-variant-numeric:tabular-nums}
+.fc-tally th,.fc-tally td{padding:6px 8px;border-bottom:1px solid var(--mist);font-weight:400;text-align:right}
+.fc-tally th[scope="row"]{text-align:left;padding-left:0}
+.fc-tally thead th,.fc-tally thead td{border-bottom:2px solid var(--ink)}
+.fc-tally thead th{vertical-align:bottom}
+.fc-verdict{margin:0;font-size:16px;font-weight:500}
+.fc-details{border-top:2px solid var(--ink);padding-top:12px}
+.fc-details summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:8px}
+.fc-details summary::-webkit-details-marker{display:none}
+.fc-details summary::before{content:"+";width:1em}
+.fc-details[open] summary::before{content:"\2013"}
+.fc-details>:not(summary){margin-top:12px}
+.fc-draw{display:flex;flex-direction:column;gap:10px}
+.fc-own{font-size:14px;padding:8px 10px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);width:100%;max-width:420px;resize:vertical}
+.fc-own:focus-visible{border-color:var(--sea);outline:2px solid var(--sea);outline-offset:0}
+.fc-error{margin:0;font-size:14px;font-weight:500}
+.fc-error:empty{display:none}
+.fc-drawchart{display:block;width:100%;height:auto;background:var(--paper);cursor:crosshair;touch-action:none}
+.fc-caption,.fc-notice{margin:0;font-size:13px;color:var(--muted)}
+@media (max-width:640px){
+.fc-product,.fc-choice{font-size:13px;padding:7px 10px}
+.fc-products{flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:6px}
+.fc-product{flex:none;scroll-snap-align:start}
+}

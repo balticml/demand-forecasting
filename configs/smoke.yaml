@@ -1,0 +1,10 @@
+# Five products, 20 trees, no search: checks the pipeline in seconds.
+name: smoke
+cutoff: 2011-06-06
+search: false
+n_estimators: 20
+max_depth: 3
+learning_rate: 0.1
+min_child_weight: 5
+seed: 42
+products: 5

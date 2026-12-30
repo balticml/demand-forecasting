@@ -1,0 +1,7 @@
+# Zero-shot foundation model, Apache-2.0, run locally on the GPU: the "just use a big model"
+# reference. It sees every week before the one it forecasts; its 0.95 quantile is its 0.9.
+name: chronos-bolt-small
+method: chronos
+model: amazon/chronos-bolt-small
+context_weeks: 104
+batch_size: 64
